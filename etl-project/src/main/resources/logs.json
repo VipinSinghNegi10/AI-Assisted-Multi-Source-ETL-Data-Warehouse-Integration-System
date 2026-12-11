@@ -1,0 +1,27 @@
+[
+  {
+    "userId": 101,
+    "action": "login",
+    "time": "2026-01-01"
+  },
+  {
+    "userId": 101,
+    "action": "purchase",
+    "time": "2026-01-02"
+  },
+  {
+    "userId": 102,
+    "action": "login",
+    "time": "2026-01-03"
+  },
+  {
+    "userId": 102,
+    "action": "logout",
+    "time": "2026-01-04"
+  },
+  {
+    "userId": 103,
+    "action": "click",
+    "time": "2026-01-05"
+  }
+]

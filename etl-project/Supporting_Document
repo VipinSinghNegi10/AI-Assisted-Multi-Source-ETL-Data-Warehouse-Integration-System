@@ -1,0 +1,52 @@
+
+Additional Document
+
+
+1. It Collects Data From Different Sources
+1.1 csv
+1.2 MySQL
+1.3 json
+
+2. It Cleans Bad Data
+2.1 Missing Email
+2.2 Wrong Email
+2.3 Wrong Phone Number
+2.4 Duplicate User
+2.5 Different Date Formats
+
+3. It Stores Clean Data Properly
+After cleaning, the system stores data in databases.
+
+3.1 MySQL
+Stores structured business data.
+
+3.1.1 User Information
+      Cleaned user data.
+
+3.1.2 Sales Data
+      Orders and purchases.
+
+3.1.3 Analytics Data
+      Business reports.
+
+3.2 MongoDB
+Stores flexible activity logs.
+User 101
+ ├── login
+ └── purchase
+
+
+4. It Avoids Reprocessing Old Data
+
+5. It Creates Business Reports
+
+5.1 Monthly Sales
+5.2 Best Selling Product
+5.3 Category Revenue
+5.4 Product Ratings
+
+
+6. It Checks Whether Data Loaded Correctly
+
+
+7. It Keeps a History of Every Run

@@ -1,0 +1,26 @@
+[
+  {
+    "productId": 1,
+    "productName": "Laptop",
+    "rating": 5,
+    "review": "Excellent product"
+  },
+  {
+    "productId": 1,
+    "productName": "Laptop",
+    "rating": 4,
+    "review": "Very good laptop"
+  },
+  {
+    "productId": 2,
+    "productName": "Shoes",
+    "rating": 2,
+    "review": "Poor quality"
+  },
+  {
+    "productId": 3,
+    "productName": "Keyboard",
+    "rating": 5,
+    "review": "Amazing keyboard"
+  }
+]

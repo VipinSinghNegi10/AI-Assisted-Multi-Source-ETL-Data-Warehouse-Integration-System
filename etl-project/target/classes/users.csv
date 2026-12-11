@@ -1,0 +1,6 @@
+id,name,email,phone,salary,updated_at
+1,John,john@email.com,9999999999,5000,2026-01-01
+2,Mary,,8888888888,4500,01/01/2026
+2,Mary,mary@email.com,8888888888,6000,2026/02/01
+3,Bob,wrongemail,123,3000,March 5 2026
+4,Alex,alex@email.com,7777777777,7000,2026-01-10
